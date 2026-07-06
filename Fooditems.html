@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>FOOD RESTAURENT</title>
+        <link rel="stylesheet" href="Fooditems.css">
+    </head>
+    <body>
+        <h1>FOOD ORDER ITEMS</h1>
+
+        <input type="number" id="price" placeholder="Enter Item Price">
+
+        <button onclick="addItem()">Add Items</button>
+
+        <button onclick="showTotal()">Calculate Bill</button>
+
+        <div id="items"></div>
+
+        <h2 id="total">Show Total: ₹0</h2>
+
+     <script>
+
+        let prices=[];
+
+        function addItem(){
+
+            let price=Number(document.getElementById("price").value);
+
+            prices.push(price);
+
+            document.getElementById("items").innerHTML+=`₹${price},`;
+
+            document.getElementById("price").value="";
+        }
+
+        function totalBill(...nums){
+             return nums.reduce((acc,curr)=>acc+curr,0);
+
+        }
+
+        function showTotal(){
+
+            let total=totalBill(...prices);
+
+            document.getElementById("total").innerHTML=`show Total:₹${total}`;
+        }
+        </script>
+    </body>
+</html>

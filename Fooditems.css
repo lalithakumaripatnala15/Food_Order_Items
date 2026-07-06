@@ -1,0 +1,23 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 50px;
+}
+input{
+    padding: 10px;
+    width: 200px;
+}
+button{
+    padding:10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+#items{
+    margin-top: 20px;
+    font-size: 22px;
+}
+#total{
+    margin-top: 20px;
+    font-size: 25px;
+    font-weight: bold;
+}
